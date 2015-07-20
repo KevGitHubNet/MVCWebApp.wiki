@@ -10,7 +10,7 @@ When used with the ActionLink method the @html directive is Razor View syntax to
 ## Questions: Adding A Model
 
 1. What is DBContext<Movie> (use the C# names "generics" and "collection")?
-DbContext is the primary class that is responsible for interacting with data as an object. It contains entity set (DbSet<TEntity>) for all the entities which is mapped to DB tables. It converts LINQ-to-Entities queries to SQL query and sends them to the database. It converts LINQ-to-Entities queries to SQL query and send it to the database. It also performs the Insert, Update and Delete operations to the database.
+DbContext is the primary class that is responsible for interacting with data as an object. It contains entity set (DbSet<TEntity>) for all the entities which is mapped to DB tables. It converts LINQ-to-Entities queries to SQL query and send it to the database. It also performs the Insert, Update and Delete operations to the database.
 2. What is the {get; set} syntax and what does it do?
 This is an accessor method for a property used to perform read/write operations on private members publicly.
 
