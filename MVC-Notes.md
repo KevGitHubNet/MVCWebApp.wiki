@@ -14,3 +14,11 @@ DbContext is the primary class that is responsible for interacting with data as 
 2. What is the {get; set} syntax and what does it do?
 This is an accessor method for a property used to perform read/write operations on private members publicly.
 
+## Questions: Configuring Databases
+
+1. How does your DBContext derived class find the database?
+By default, the Entity Framework looks for a connection string named the same as the object context class (MovieDBContext for this project). The name of the connection string must match the name of the DbContext class.  If you don't specify a connection string, Entity Framework will create a LocalDB database in the users directory with the fully qualified name of the DbContextclass (in this case MvcMovie.Models.MovieDBContext). Note: You can name the database anything you like, as long as it has the .MDF  suffix. For example, we could name the database MyFilms.mdf. 
+2. Where are ConnectionStrings stored?
+The connection string can be found and edited from the root Web.config file of your project. 
+3. What is the format for a connection string? 
+The name of the connection string must match the name of the DbContext class. 
