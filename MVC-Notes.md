@@ -23,3 +23,12 @@ The connection string can be found and edited from the root Web.config file of y
 (Between the tags <connectionStrings>.......</connectionStrings>).
 3. What is the format for a connection string? 
 The name of the connection string must match the name of the DbContext class. 
+
+## Questions: Scaffolding Controllers
+
+1. What file handles validation for numbers in this application?
+/Scripts/jquery.validate.js
+2. What is the razor directive to repeat each movie?
+@foreach found in the /Views/Movies/Index.cshtml file
+3. In what folder is your database stored?
+In the root Web.config file between the connectionString tags.
