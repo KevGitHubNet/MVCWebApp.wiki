@@ -29,4 +29,4 @@ The connection string can be found and edited from the root Web.config file of y
 2. What is the razor directive to repeat each movie?
 @foreach found in the /Views/Movies/Index.cshtml file
 3. In what folder is your database stored?
-In the root Web.config file between the connectionString tags.
+In the root Web.config file between the connectionString tags(.mdf).
