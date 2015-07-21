@@ -30,3 +30,16 @@ The connection string can be found and edited from the root Web.config file of y
 @foreach found in the /Views/Movies/Index.cshtml file
 3. In what folder is your database stored?
 In the root Web.config file between the connectionString tags(.mdf - db schema and data).
+
+## Questions: Understanding Scaffolding Controllers
+
+1. Which HTTP verb is used to load Edit form? GET??
+2. Which HTTP verb is used to store updates? POST??
+3. Name 4 Razor directives that can help build a form to edit an item in your model. Describe what each of them do.
+a)b)
+
+## Questions: Adding Search
+
+1. Does the Search function use a Get or Post? Why?
+2. How does the controller filter the movie results?
+3. How does the controller know if the user just pressed search (or looking at all the movies)?
