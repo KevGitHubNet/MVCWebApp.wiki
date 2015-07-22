@@ -55,3 +55,9 @@ a)b)
 1. What C# language feature manages validation?
 2. What property tells you if the model has errors or not?
 3. What Razor attributes help to generate error messages in the view?
+
+## Questions: Migrations and Seeding
+
+1. How does the application indicate that a movie is not found?
+2. How does the application confirm delete operations?
+3. How do you create an action method whose name does not match the URL?
