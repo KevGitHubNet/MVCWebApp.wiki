@@ -48,7 +48,7 @@ a)b)
 
 1. What is the method that creates the initial values in the database? The Seed method. Within the Package Manager Console window, type the command 'add-migration <description>'.
 2. Why is it important to ensure that records are added only when they do not already exist? Under what conditions would records already exist? The Seed method runs with every migration and so rows cannot be inserted that already exist in the table of the database. The "upsert" operation prevents errors that would happen if you try to insert a row that already exists, but it overrides any changes to data that you may have made while testing the application.
-3. What two methods must you run to migrate your database both forward and backward? In movies.cs use up method for upward migration and down method for downward migration.
+3. What two methods must you run to migrate your database both forward and backward? In movies.cs use the up method for upward migration and the down method for downward migration.
 
 ## Questions: Migrations
 
