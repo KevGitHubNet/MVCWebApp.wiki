@@ -43,3 +43,9 @@ a)b)
 1. Does the Search function use a Get or Post? Why?
 2. How does the controller filter the movie results?
 3. How does the controller know if the user just pressed search (or looking at all the movies)?
+
+## Questions: Migrations and Seeding
+
+1. What is the method that creates the initial values in the database? Within the Package Manager Console window, type the command 'add-migration <description>'.
+2. Why is it important to ensure that records are added only when they do not already exist? Under what conditions would records already exist? The Seed method runs with every migration and so rows cannot be inserted that already exist in the table of the database. The "upsert" operation prevents errors that would happen if you try to insert a row that already exists, but it overrides any changes to data that you may have made while testing the application.
+3. What two methods must you run to migrate your database both forward and backward? add-migration <description> and update-database
